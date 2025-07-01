@@ -1,6 +1,6 @@
 # GGOT: Uncovering critical transitions and molecule mechanisms in disease progressions using Gaussian graphical optimal transport
 
-This repository contains our proposed methods *Gaussian Graphical Optimal Transport* (GGOT) for detecting critical transitions and identifying trigger molecules of diseases, the corresponding pre-processed diseases datasets from TCGA and GEO databases, and pre-processed Protein-Protein Interaction (PPI) Networks of the Human and Mouse Genomes.
+This repository contains our proposed methods *Gaussian Graphical Optimal Transport* (GGOT) for detecting critical transitions and identifying trigger molecules of diseases. We provide the corresponding pre-processed diseases datasets from TCGA and GEO databases, and pre-processed Protein-Protein Interaction (PPI) Networks of the Human and Mouse Genomes to validate our method.
 
 Code for the paper:
 
